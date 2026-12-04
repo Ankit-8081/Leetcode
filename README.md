@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ankit-8081/Leetcode/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/Ankit-8081/Leetcode/tree/master/0415-add-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit-8081/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ankit-8081/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
@@ -154,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Ankit-8081/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Ankit-8081/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->

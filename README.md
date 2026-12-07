@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ankit-8081/Leetcode/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/Ankit-8081/Leetcode/tree/master/0415-add-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit-8081/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ankit-8081/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ankit-8081/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ankit-8081/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
@@ -180,4 +181,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Ankit-8081/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ankit-8081/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Greedy
+|  |
+| ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ankit-8081/Leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 <!---LeetCode Topics End-->

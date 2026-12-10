@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/Ankit-8081/Leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Ankit-8081/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Ankit-8081/Leetcode/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Ankit-8081/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Ankit-8081/Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ankit-8081/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Bit Manipulation
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Ankit-8081/Leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Ankit-8081/Leetcode/tree/master/0013-roman-to-integer) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit-8081/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/Ankit-8081/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Ankit-8081/Leetcode/tree/master/2301-match-substring-after-replacement) |
 ## Linked List
 |  |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Ankit-8081/Leetcode/tree/master/0067-add-binary) |
 | [0415-add-strings](https://github.com/Ankit-8081/Leetcode/tree/master/0415-add-strings) |
+| [2295-replace-elements-in-an-array](https://github.com/Ankit-8081/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Ankit-8081/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Newton's Method
 |  |

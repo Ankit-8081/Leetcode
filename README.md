@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Ankit-8081/Leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Ankit-8081/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0027-remove-element](https://github.com/Ankit-8081/Leetcode/tree/master/0027-remove-element) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ankit-8081/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ankit-8081/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Ankit-8081/Leetcode/tree/master/1202-smallest-string-with-swaps) |
@@ -188,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Ankit-8081/Leetcode/tree/master/0027-remove-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Ankit-8081/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Ankit-8081/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Ankit-8081/Leetcode/tree/master/3983-subsequence-after-one-replacement) |

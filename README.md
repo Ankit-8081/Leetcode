@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Ankit-8081/Leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Ankit-8081/Leetcode/tree/master/0069-sqrtx) |
 | [0172-factorial-trailing-zeroes](https://github.com/Ankit-8081/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
+| [0319-bulb-switcher](https://github.com/Ankit-8081/Leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Ankit-8081/Leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Ankit-8081/Leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Ankit-8081/Leetcode/tree/master/0367-valid-perfect-square) |
@@ -265,4 +266,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ankit-8081/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ankit-8081/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

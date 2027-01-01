@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Ankit-8081/Leetcode/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Ankit-8081/Leetcode/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Ankit-8081/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0793-preimage-size-of-factorial-zeroes-function](https://github.com/Ankit-8081/Leetcode/tree/master/0793-preimage-size-of-factorial-zeroes-function) |
 | [1201-ugly-number-iii](https://github.com/Ankit-8081/Leetcode/tree/master/1201-ugly-number-iii) |
@@ -297,4 +298,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Ankit-8081/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Ankit-8081/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
